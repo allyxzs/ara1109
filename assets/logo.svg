@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 1109 Mindful Eating Plan logo: a plate with a leaf over weekly steps">
+  <rect width="240" height="240" rx="48" fill="#1c1f16"/>
+  <rect x="34" y="196" width="42" height="14" rx="4" fill="#46503a"/>
+  <rect x="82" y="182" width="42" height="14" rx="4" fill="#5c6d4e"/>
+  <rect x="130" y="168" width="42" height="14" rx="4" fill="#7d9b74"/>
+  <rect x="178" y="154" width="34" height="14" rx="4" fill="#a8c3a0"/>
+  <circle cx="112" cy="96" r="66" fill="#262a1e" stroke="#a8c3a0" stroke-width="6"/>
+  <circle cx="112" cy="96" r="42" fill="#39432f"/>
+  <path d="M112 128 C84 104 84 66 112 46 C140 66 140 104 112 128 Z" fill="#a8c3a0"/>
+  <path d="M112 122 C112 96 112 72 112 54" stroke="#1c2416" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="186" cy="52" r="10" fill="#e8b06a"/>
+</svg>
